@@ -124,7 +124,7 @@ data noMissing;
 	if Schooling=. then
 		Schooling=Schooling_mean;
 	if Total_expenditure=. then
-		Total_expenditure=Total_expenditure;
+		Total_expenditure=Total_expenditure_mean;
 
 	if country ne '';
 	keep country year status Life_expectancy Adult_Mortality infant_deaths Hepatitis_B 
